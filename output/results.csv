@@ -1,0 +1,5 @@
+Resume,Similarity,Skill Score,Experience,Education,Final Score,Recommendation,Reason
+Resume2.pdf,53.17,100.0,100,90,80.27,Strong Match,"Candidate has relevant experience in Generative AI, NLP, and Machine Learning, with a strong foundation in deep learning, Transformers, transfer learning, and business-focused AI solutions."
+Resume3.pdf,47.78,94.12,90,80,73.35,Strong Match,"The candidate has relevant experience in Generative AI, NLP, and LLM-based systems, as well as strong skills in Python, SQL, and AI/ML frameworks. However, there is a missing skill in CNNs, RNNs, and Transformer architectures."
+My_Resume.pdf,0.0,33.33,60,80,30.0,Weak Match,Lacks necessary skills and experience in required areas
+Resume1.pdf,0.52,0.0,0,0,0.21,No Match,"Resume does not match the job description for any skills, experience, and education."

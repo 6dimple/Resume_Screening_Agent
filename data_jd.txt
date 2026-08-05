@@ -1,0 +1,40 @@
+Job Title: AI/ML Engineer – Generative AI
+
+We are looking for an AI/ML Engineer with hands-on experience in Machine Learning, Natural Language Processing (NLP), Large Language Models (LLMs), and Generative AI applications.
+
+Responsibilities:
+- Design and develop AI/ML applications using Python.
+- Build and optimize Retrieval-Augmented Generation (RAG) pipelines.
+- Develop NLP solutions including text classification, named entity recognition, and sentiment analysis.
+- Work with Hugging Face Transformers, LangChain, and LLM APIs.
+- Build scalable data pipelines for preprocessing, feature engineering, and model deployment.
+- Deploy AI models on cloud platforms such as Microsoft Azure or AWS.
+- Collaborate with cross-functional teams to design and improve AI products.
+- Optimize model performance and maintain production-quality AI pipelines.
+
+Required Skills:
+- Python
+- SQL
+- TensorFlow or PyTorch
+- Scikit-learn
+- Hugging Face Transformers
+- LangChain
+- OpenAI API or Anthropic Claude API
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- Generative AI
+- NLP
+- Pandas
+- NumPy
+- ETL Pipelines
+- Feature Engineering
+- Microsoft Azure or AWS
+- Git
+
+Preferred Qualifications:
+- Experience with multi-modal AI applications.
+- Experience in text generation or text-to-audio systems.
+- Knowledge of CNNs, RNNs, and Transformer architectures.
+- Strong communication and problem-solving skills.
+- Bachelor's degree in Artificial Intelligence, Computer Science, or a related field.
+- 0-2 years of experience in AI/ML or Generative AI.
